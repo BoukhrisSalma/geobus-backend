@@ -1,0 +1,9 @@
+node_modules/
+.env
+uploads/
+*.log
+npm-debug.log*
+nodemon.json
+scratch/
+dist/
+.DS_Store
